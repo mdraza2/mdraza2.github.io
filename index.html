@@ -279,11 +279,28 @@ section {
 
 .project {
   overflow: hidden;
+  padding: 20px;
+}
+
+.project-image {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: 0.5s;
+  background: linear-gradient(135deg, #10254a, #25164c);
+}
+
+.project:hover .project-image {
+  transform: scale(1.02);
+  box-shadow: 0 0 25px #42c8ff33;
 }
 
 .project-icon {
   font-size: 35px;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 .project h3 {
@@ -466,26 +483,42 @@ footer {
   <div class="projects">
 
     <div class="glass project">
-      <div class="project-icon">🌱</div>
-      <h3>Cyber-Greenhouse</h3>
-      <p>
-        A single-plant smart irrigation prototype designed to monitor
-        soil moisture and automate watering. The project explores
-        sensor-based plant care with a microcontroller, water pump,
-        display, and environmental sensors.
-      </p>
-      <div class="project-label">Smart Irrigation · EEE</div>
+      <img
+        src="images/cyber-greenhouse.jpg"
+        alt="Cyber-Greenhouse smart irrigation prototype"
+        class="project-image"
+      >
+
+      <div class="project-content">
+        <div class="project-icon">🌱</div>
+        <h3>Cyber-Greenhouse</h3>
+        <p>
+          A single-plant smart irrigation prototype designed to monitor
+          soil moisture and automate watering. The project explores
+          sensor-based plant care with a microcontroller, water pump,
+          display, and environmental sensors.
+        </p>
+        <div class="project-label">Smart Irrigation · EEE</div>
+      </div>
     </div>
 
     <div class="glass project">
-      <div class="project-icon">⚡</div>
-      <h3>Regenerative Braking Chopper</h3>
-      <p>
-        A power electronics college project exploring regenerative
-        braking in a DC motor system using switching circuits,
-        MOSFETs, and energy recovery principles.
-      </p>
-      <div class="project-label">Power Electronics · DC Motor</div>
+      <img
+        src="images/regenerative-braking.jpg"
+        alt="Regenerative braking DC motor power electronics prototype"
+        class="project-image"
+      >
+
+      <div class="project-content">
+        <div class="project-icon">⚡</div>
+        <h3>Regenerative Braking Chopper</h3>
+        <p>
+          A power electronics project exploring regenerative braking
+          in a DC motor system using switching circuits, MOSFETs,
+          and energy recovery principles.
+        </p>
+        <div class="project-label">Power Electronics · DC Motor</div>
+      </div>
     </div>
 
   </div>
